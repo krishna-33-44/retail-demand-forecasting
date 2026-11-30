@@ -1,0 +1,13 @@
+﻿horizon,model,sum_actual,sum_predicted,wape_percent_mean,mae_mean,pooled_bias_percent
+1,lightgbm_l1_capped,7378096.0,4820705.696,65.407,44.268,-34.662
+1,lightgbm_tweedie_uncapped,7378096.0,7121771.294,69.292,45.6,-3.474
+1,reconciled_additive,7378096.0,7121771.294,71.228,47.055,-3.474
+1,reconciled_multiplicative,7378096.0,7121771.294,73.18,48.398,-3.474
+2,lightgbm_l1_capped,7055982.0,4539756.217,71.631,48.105,-35.661
+2,lightgbm_tweedie_uncapped,7055982.0,6840242.71,79.28,51.426,-3.058
+2,reconciled_additive,7055982.0,6840242.71,79.881,51.84,-3.058
+2,reconciled_multiplicative,7055982.0,6840242.71,82.48,53.634,-3.058
+3,lightgbm_l1_capped,6740925.0,4612171.053,75.727,50.211,-31.58
+3,lightgbm_tweedie_uncapped,6740925.0,6829737.213,85.885,55.016,1.318
+3,reconciled_additive,6740925.0,6829737.213,85.909,55.04,1.318
+3,reconciled_multiplicative,6740925.0,6829737.213,88.946,57.126,1.318

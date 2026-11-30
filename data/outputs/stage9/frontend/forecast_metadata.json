@@ -1,0 +1,25 @@
+{
+  "generated": "2026-11-29T11:00:39",
+  "planning_model": "lightgbm_tweedie_uncapped",
+  "method": "Direct forecast, one model per horizon. Uncapped Tweedie (power 1.5) on quantity.",
+  "horizons_months_ahead": [
+    1,
+    2,
+    3
+  ],
+  "historical_bias_range_percent": [
+    -3.47,
+    1.32
+  ],
+  "bias_definition": "(forecast - actual) / actual, pooled across three backtest folds",
+  "accuracy_note": "Totals have been unbiased within a few percent in backtesting. Pair-level accuracy is lower than the capped model and is not published.",
+  "not_published": [
+    "pair-level quantities",
+    "pair-level prices"
+  ],
+  "limitations": [
+    "Backtest covers three folds only; the bias range is not a confidence interval for the future.",
+    "Forecasts assume the historical pattern continues. The data ends in December 2011.",
+    "Seasonal estimates rest on two years of data."
+  ]
+}

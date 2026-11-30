@@ -1,0 +1,57 @@
+STAGE 4 MONTHLY AGGREGATION REPORT
+Generated: 2026-11-28T15:32:52
+==============================================================================
+
+PANEL RULES
+------------------------------------------------------------------------------
+Grain: StockCode x Country x complete calendar month (24 months, Dec 2009 to Nov 2011).
+Each pair is observed from its first to its last sale month.
+  sold: pair had sales that month.
+  zero_within_span: no sales, but the month lies inside the pair's span. Genuine zero.
+  outside span: not in the panel (product may not have been on sale).
+Price is observed only in sold months. Zero months have no price.
+
+PRIMARY PANEL (demand definitions, used for forecasting)
+------------------------------------------------------------------------------
+panel_rows: 204855
+pairs: 27815
+complete_months: 24
+sold_rows: 121362
+zero_within_span_rows: 83493
+zero_within_span_share_percent: 40.76
+median_span_months: 2.0
+pairs_with_single_span_month: 12881
+quantity_sold_total: 10568254
+revenue_sold_total: 18627644.55
+return_units_in_panel: 72938
+return_units_outside_spans_excluded: 14007
+sales_pair_months_in_aggregation: 121362
+
+SENSITIVITY PANEL (keeps delayed matches, for the Stage 7 comparison)
+------------------------------------------------------------------------------
+panel_rows: 206086
+pairs: 28073
+complete_months: 24
+sold_rows: 122005
+zero_within_span_rows: 84081
+zero_within_span_share_percent: 40.8
+median_span_months: 2.0
+pairs_with_single_span_month: 13041
+quantity_sold_total: 10760369
+revenue_sold_total: 18835966.41
+return_units_in_panel: 198283
+return_units_outside_spans_excluded: 80209
+sales_pair_months_in_aggregation: 122005
+
+PAIR HISTORY (primary panel): sold share of span months, percent
+------------------------------------------------------------------------------
+count    27815.00
+mean        77.64
+std         30.65
+min          8.33
+25%         50.00
+50%        100.00
+75%        100.00
+max        100.00
+
+Full pair table: pair_span_summary.csv

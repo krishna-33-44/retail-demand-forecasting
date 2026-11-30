@@ -1,0 +1,58 @@
+{
+  "cutoff_month": "2011-11",
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "forecast_months": [
+    "2011-12",
+    "2012-01",
+    "2012-02"
+  ],
+  "active_lookback_months": 3,
+  "price_min_sold_months": 3,
+  "quantity_model": "lightgbm_l1_direct",
+  "quantity_cap_by_horizon": {
+    "1": 812.0,
+    "2": 842.0,
+    "3": 857.0
+  },
+  "feature_columns": [
+    "lag_qty_1",
+    "lag_qty_3",
+    "lag_qty_6",
+    "lag_qty_12",
+    "roll_mean_qty_3",
+    "roll_std_qty_3",
+    "roll_mean_qty_6",
+    "roll_std_qty_6",
+    "roll_mean_qty_12",
+    "roll_std_qty_12",
+    "sold_share_last_6",
+    "sold_share_last_12",
+    "months_since_first_sale",
+    "months_since_last_sale",
+    "cumulative_sold_months",
+    "lag_revenue_1",
+    "lag_price_1",
+    "last_observed_price",
+    "roll_mean_price_6",
+    "lag_return_units_1",
+    "roll_mean_return_units_3",
+    "product_qty_lag_1",
+    "product_qty_roll_mean_3",
+    "country_code",
+    "month_of_year",
+    "quarter",
+    "is_q4"
+  ],
+  "models_saved": [
+    "direct_quantity_h1.joblib",
+    "direct_quantity_h2.joblib",
+    "direct_quantity_h3.joblib",
+    "direct_price_change_h1.joblib",
+    "direct_price_change_h2.joblib",
+    "direct_price_change_h3.joblib"
+  ]
+}

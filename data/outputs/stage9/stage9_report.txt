@@ -1,0 +1,24 @@
+STAGE 9 FRONTEND OUTPUTS REPORT
+Generated: 2026-11-29T11:00:39
+==============================================================================
+
+PLANNING TOTALS
+------------------------------------------------------------------------------
+forecast_month  capped_l1_total  uncapped_tweedie_total  reconciled_total
+       2011-12         284859.0                374244.0          374244.0
+       2012-01         200484.0                300074.0          300074.0
+       2012-02         185671.0                249496.0          249496.0
+
+HISTORICAL BIAS RANGE (pooled, planning model)
+------------------------------------------------------------------------------
+-3.47% to 1.32%
+
+SCOPE COVERAGE
+------------------------------------------------------------------------------
+95.02% of 2011-11 demand came from pairs active in the preceding three months.
+If this share is well below 100%, the frontend must label totals as active-pair totals.
+
+FRONTEND FILES
+------------------------------------------------------------------------------
+forecast_totals.json: planning totals, plausible range, scope and history.
+forecast_metadata.json: method, bias definition, limitations, what is not published.

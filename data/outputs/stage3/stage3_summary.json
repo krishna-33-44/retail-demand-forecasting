@@ -1,0 +1,62 @@
+{
+  "overall": {
+    "rows_total": 1033036,
+    "rows_partial_month_excluded": 25247,
+    "rows_analysis_window": 1007789,
+    "analysis_window_start": "2009-12-01 07:45:00",
+    "analysis_window_end": "2011-11-30 17:42:00",
+    "complete_months_in_window": 24,
+    "sales_rows": 972746,
+    "sales_units": 10568254,
+    "sales_revenue": 18627644.55,
+    "weighted_average_unit_price": 1.7626,
+    "distinct_invoices_with_sales": 38453,
+    "distinct_products_sold": 4869,
+    "distinct_countries_sold": 43,
+    "distinct_customers_with_id": 5814
+  },
+  "country_concentration": {
+    "countries": 43,
+    "top_1_country_share_percent": 85.2986,
+    "top_3_countries_share_percent": 91.3965,
+    "top_5_countries_share_percent": 94.9579,
+    "united_kingdom_share_percent": 85.2986
+  },
+  "product_concentration": {
+    "products": 4869,
+    "top_1_percent_of_products_revenue_share": 0.186,
+    "top_5_percent_of_products_revenue_share": 0.4592,
+    "top_10_percent_of_products_revenue_share": 0.6211,
+    "top_20_percent_of_products_revenue_share": 0.7833,
+    "products_for_50_percent_revenue": 293,
+    "products_for_80_percent_revenue": 1050
+  },
+  "product_country_activity": {
+    "product_country_pairs_with_sales": 27815,
+    "median_active_months_per_pair": 2.0,
+    "pairs_active_1_month_percent": 46.3095,
+    "pairs_active_under_3_months_percent": 62.211,
+    "pairs_active_12_plus_months_percent": 11.9684,
+    "revenue_share_from_pairs_12_plus_months_percent": 76.4122,
+    "revenue_share_from_pairs_under_3_months_percent": 4.8311
+  },
+  "price_variability": {
+    "products_with_enough_sales_for_variability": 4183,
+    "median_coefficient_of_variation": 0.3396,
+    "p75_coefficient_of_variation": 0.3983,
+    "p90_coefficient_of_variation": 0.5758
+  },
+  "returns": {
+    "zero_price_return_rows_excluded": 3363,
+    "zero_price_return_units_excluded": 564176,
+    "return_rows_in_window": 13089,
+    "cancellation_rows_in_window": 13089,
+    "other_negative_quantity_rows_in_window": 0,
+    "return_units_total": 86945,
+    "return_units_cancellations": 86945,
+    "return_units_other_negatives": 0,
+    "return_revenue_total": 914076.42,
+    "return_units_as_percent_of_sales_units": 0.8227,
+    "return_revenue_as_percent_of_sales_revenue": 4.9071
+  }
+}

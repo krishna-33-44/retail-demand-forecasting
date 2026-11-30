@@ -1,0 +1,149 @@
+STAGE 3 EXPLORATORY DATA ANALYSIS REPORT
+Generated: 2026-11-28T15:22:28
+==============================================================================
+
+ANALYSIS WINDOW
+------------------------------------------------------------------------------
+Partial months are excluded from trends, rankings and concentration.
+Anomaly checks use all rows.
+
+OVERALL SUMMARY
+------------------------------------------------------------------------------
+rows_total: 1033036
+rows_partial_month_excluded: 25247
+rows_analysis_window: 1007789
+analysis_window_start: 2009-12-01 07:45:00
+analysis_window_end: 2011-11-30 17:42:00
+complete_months_in_window: 24
+sales_rows: 972746
+sales_units: 10568254
+sales_revenue: 18627644.55
+weighted_average_unit_price: 1.7626
+distinct_invoices_with_sales: 38453
+distinct_products_sold: 4869
+distinct_countries_sold: 43
+distinct_customers_with_id: 5814
+
+RETURNS AND CANCELLATIONS (analysis window)
+------------------------------------------------------------------------------
+zero_price_return_rows_excluded: 3363
+zero_price_return_units_excluded: 564176
+return_rows_in_window: 13089
+cancellation_rows_in_window: 13089
+other_negative_quantity_rows_in_window: 0
+return_units_total: 86945
+return_units_cancellations: 86945
+return_units_other_negatives: 0
+return_revenue_total: 914076.42
+return_units_as_percent_of_sales_units: 0.8227
+return_revenue_as_percent_of_sales_revenue: 4.9071
+
+COUNTRY CONCENTRATION
+------------------------------------------------------------------------------
+countries: 43
+top_1_country_share_percent: 85.2986
+top_3_countries_share_percent: 91.3965
+top_5_countries_share_percent: 94.9579
+united_kingdom_share_percent: 85.2986
+
+TOP 10 COUNTRIES BY REVENUE
+------------------------------------------------------------------------------
+       country  sales_revenue  sales_units  sales_invoices  distinct_products  distinct_customers  revenue_share_percent  cumulative_revenue_share_percent
+United Kingdom    15889116.45      8695456           35231               4859                5307                85.2986                           85.2986
+          EIRE      599486.44       324235             566               2771                   3                 3.2183                           88.5169
+   Netherlands      536408.87       374469             213               1225                  22                 2.8796                           91.3965
+       Germany      373352.03       217796             735               2153                 106                 2.0043                           93.4008
+        France      290042.40       178325             578               1980                  92                 1.5571                           94.9579
+     Australia      167368.80       103532              86                786                  15                 0.8985                           95.8564
+   Switzerland       93463.11        52384              82               1278                  22                 0.5017                           96.3581
+        Sweden       85843.74        88337              98                584                  19                 0.4608                           96.8189
+         Spain       84870.32        44161             139               1383                  37                 0.4556                           97.2745
+       Denmark       63446.89       234681              41                440                  11                 0.3406                           97.6151
+
+PRODUCT CONCENTRATION
+------------------------------------------------------------------------------
+products: 4869
+top_1_percent_of_products_revenue_share: 0.186
+top_5_percent_of_products_revenue_share: 0.4592
+top_10_percent_of_products_revenue_share: 0.6211
+top_20_percent_of_products_revenue_share: 0.7833
+products_for_50_percent_revenue: 293
+products_for_80_percent_revenue: 1050
+
+TOP 10 PRODUCTS BY REVENUE
+------------------------------------------------------------------------------
+stock_code              canonical_description  sales_revenue  sales_units  sales_invoices  distinct_countries  active_months  revenue_share_percent  cumulative_revenue_share_percent
+     22423           REGENCY CAKESTAND 3 TIER      317922.88        25469            3749                  31             21                 1.7067                            1.7067
+    85123A WHITE HANGING HEART T-LIGHT HOLDER      251793.12        91962            5266                  22             24                 1.3517                            3.0584
+    85099B            JUMBO BAG RED RETROSPOT      176873.87        94830            3915                  21             24                 0.9495                            4.0079
+     47566                      PARTY BUNTING      146535.66        27866            2635                  21             24                 0.7867                            4.7946
+     84879      ASSORTED COLOUR BIRD ORNAMENT      126477.25        78294            2752                  19             24                 0.6790                            5.4736
+     22086     PAPER CHAIN KIT 50'S CHRISTMAS      109594.78        32491            1891                  12             23                 0.5883                            6.0619
+     79321                      CHILLI LIGHTS       77459.44        15277            1099                  10             24                 0.4158                            6.4777
+     22386            JUMBO BAG PINK POLKADOT       74587.21        38526            2214                  17             23                 0.4004                            6.8781
+     22197               SMALL POPCORN HOLDER       73922.65        82047            2253                  17             24                 0.3968                            7.2749
+     20725            LUNCH BAG RED RETROSPOT       69505.94        39360            2996                  21             24                 0.3731                            7.6480
+
+PRODUCT-COUNTRY SPARSITY (pairs with any sales)
+------------------------------------------------------------------------------
+product_country_pairs_with_sales: 27815
+median_active_months_per_pair: 2.0
+pairs_active_1_month_percent: 46.3095
+pairs_active_under_3_months_percent: 62.211
+pairs_active_12_plus_months_percent: 11.9684
+revenue_share_from_pairs_12_plus_months_percent: 76.4122
+revenue_share_from_pairs_under_3_months_percent: 4.8311
+
+ active_months  pair_count  share_of_pairs_percent  cumulative_share_of_pairs_percent
+             1       12881                 46.3095                            46.3095
+             2        4423                 15.9015                            62.2110
+             3        2183                  7.8483                            70.0593
+             4        1377                  4.9506                            75.0099
+             5         953                  3.4262                            78.4361
+             6         763                  2.7431                            81.1792
+             7         559                  2.0097                            83.1889
+             8         426                  1.5315                            84.7204
+             9         385                  1.3841                            86.1045
+            10         283                  1.0174                            87.1219
+...full table in pair_activity_distribution.csv
+
+SEASONALITY BY CALENDAR MONTH (rough: at most 2 observations each)
+------------------------------------------------------------------------------
+calendar_month  months_observed  mean_sales_units  mean_sales_revenue  mean_return_rate_units
+            01                2          348950.0          597024.065                  0.0068
+            02                2          328984.0          517661.365                  0.0049
+            03                2          447411.0          719103.890                  0.0054
+            04                2          334115.5          574807.925                  0.0217
+            05                2          387690.0          679781.735                  0.0100
+            06                2          387450.0          684268.735                  0.0070
+            07                2          364352.5          651337.505                  0.0071
+            08                2          399110.5          685277.455                  0.0094
+            09                2          570589.0          936491.095                  0.0074
+            10                2          604679.0         1069398.960                  0.0057
+            11                2          722629.5         1419320.610                  0.0064
+            12                2          388166.0          779348.935                  0.0125
+
+DISTRIBUTIONS
+------------------------------------------------------------------------------
+statistic  sales_quantity  sales_unit_price  returned_quantity_absolute
+    count   972746.000000     972746.000000                13089.000000
+     mean       10.864351          3.329754                    6.642601
+      std       64.770861          4.625812                   47.830746
+      min        1.000000          0.030000                    1.000000
+       1%        1.000000          0.290000                    1.000000
+       5%        1.000000          0.420000                    1.000000
+      25%        1.000000          1.250000                    1.000000
+      50%        4.000000          2.100000                    1.000000
+      75%       12.000000          4.130000                    3.000000
+      95%       30.000000          9.950000                   18.000000
+      99%      100.000000         16.950000                   96.000000
+      max    19152.000000       1157.150000                 3114.000000
+ skewness      106.238195         40.641821                   37.342544
+
+PRICE VARIABILITY WITHIN PRODUCTS
+------------------------------------------------------------------------------
+products_with_enough_sales_for_variability: 4183
+median_coefficient_of_variation: 0.3396
+p75_coefficient_of_variation: 0.3983
+p90_coefficient_of_variation: 0.5758
+

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demand Planning Brief</title>
+<style>
+:root{--bg:#000;--ink:#F4F4F2;--mu:#9A9A96;--fa:#5A5A57;--ln:#1E1E1C;--ac:#C9B98C;--se:Georgia,"Times New Roman",serif;--sa:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.7 var(--sa);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,30%),rgba(201,185,140,.05),transparent 70%)}
+nav{position:fixed;top:0;left:0;right:0;z-index:9;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav div{max-width:960px;margin:auto;padding:14px 32px;display:flex;gap:26px;overflow-x:auto}
+nav a{color:var(--mu);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:color .2s}
+nav a:hover,nav a.on{color:var(--ink)}
+#bar{position:absolute;left:0;bottom:-1px;height:1px;background:var(--ac);width:0}
+.pg{max-width:960px;margin:auto;padding:110px 32px 90px;position:relative}
+section{padding:72px 0;border-top:1px solid var(--ln)}
+section:first-child{border:0;padding-top:20px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.ey{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mu);margin-bottom:18px}
+h1,h2{font-family:var(--se);font-weight:400;letter-spacing:-.01em}
+h1{font-size:40px;line-height:1.2;margin-bottom:20px}
+h2{font-size:28px;line-height:1.3;margin-bottom:18px}
+p{max-width:660px;margin-bottom:14px}
+.lede{font-size:18px;line-height:1.6}
+.mu{color:var(--mu);font-size:15px}
+.t{border-bottom:1px dotted var(--fa);cursor:help}
+.tabs{display:flex;gap:10px;margin:30px 0 6px;flex-wrap:wrap}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.tab,.ch{border:1px solid var(--ln);padding:9px 18px;font-size:13px;letter-spacing:.06em;color:var(--mu);transition:all .25s}
+.tab:hover,.ch:hover{border-color:var(--fa);color:var(--ink);transform:translateY(-1px)}
+.tab.on,.ch.on{border-color:var(--ac);color:var(--ink)}
+button:focus-visible,.t:focus-visible,.sc:focus-visible{outline:1px solid var(--ac);outline-offset:3px}
+.hn{font-family:var(--se);font-size:96px;font-weight:300;line-height:1;letter-spacing:-.02em;margin:22px 0 8px;font-variant-numeric:tabular-nums}
+.un{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.rb{position:relative;height:1px;background:var(--ln);margin:34px 0 10px;max-width:660px}
+#band{position:absolute;top:-3px;height:7px;background:rgba(201,185,140,.28);border:1px solid var(--ac);transition:all .6s cubic-bezier(.2,.7,.2,1)}
+#mk{position:absolute;top:-8px;width:1px;height:17px;background:var(--ink);transition:left .6s cubic-bezier(.2,.7,.2,1)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border:1px solid var(--ln)}
+.card{padding:26px 22px;position:relative;transition:background .3s,transform .3s;display:block;width:100%}
+.card+.card{border-left:1px solid var(--ln)}
+.card:hover{background:radial-gradient(240px circle at var(--x,50%) var(--y,50%),rgba(201,185,140,.1),transparent 70%)}
+.card.on{box-shadow:inset 0 -1px 0 var(--ac)}
+.card .mo{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.card .vl{font-family:var(--se);font-size:34px;margin:8px 0 4px;font-variant-numeric:tabular-nums}
+.card .rg{font-size:13px;color:var(--mu)}
+.sb{position:relative;height:1px;background:var(--ln);margin:34px 0 12px;max-width:660px}
+#sf{position:absolute;left:0;top:-1px;height:3px;background:var(--ac);width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.xr{display:grid;grid-template-columns:210px 1fr 70px;gap:18px;align-items:center;padding:14px 8px;border-bottom:1px solid var(--ln);transition:background .25s}
+.xr:first-child{border-top:1px solid var(--ln)}
+.xr:hover{background:#0b0b0a}
+.xr span{font-size:14px;color:var(--mu)}
+.xr.pub span{color:var(--ink)}
+.xr b{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);font-weight:400;margin-left:6px}
+.tk{position:relative;height:9px;background:#0d0d0c;display:block}
+.tk u{position:absolute;left:50%;top:-4px;height:17px;width:1px;background:var(--mu)}
+.tk s{position:absolute;top:0;height:100%;background:var(--fa);animation:gr .7s ease both;transform-origin:var(--o,left)}
+.xr.pub .tk s{background:var(--ac)}
+@keyframes gr{from{transform:scaleX(0)}}
+.xr em{font-style:normal;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+.cc{padding:22px 18px 22px 0}
+.cg{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.cc+.cc{padding-left:20px;border-left:1px solid var(--ln)}
+.cc .vl{font-family:var(--se);font-size:32px;margin:6px 0 2px;animation:fd .5s ease;font-variant-numeric:tabular-nums}
+@keyframes fd{from{opacity:0;transform:translateY(5px)}}
+.cc .mo,.cc .rg{font-size:12px;color:var(--mu);letter-spacing:.1em;text-transform:uppercase}
+.cc .rg{letter-spacing:.02em;text-transform:none;font-size:13px}
+.sw{display:inline-flex;align-items:center;gap:14px;font-size:14px;color:var(--mu)}
+.sw i{width:42px;height:22px;border:1px solid var(--fa);border-radius:22px;position:relative;transition:border-color .3s}
+.sw i::after{content:"";position:absolute;top:4px;left:4px;width:12px;height:12px;border-radius:50%;background:var(--mu);transition:all .3s}
+.sw[aria-checked=true] i{border-color:var(--ac)}
+.sw[aria-checked=true] i::after{left:24px;background:var(--ac)}
+.sw:hover{color:var(--ink)}
+#sb{display:flex;gap:8px;align-items:flex-end;height:210px;margin-top:30px}
+.sc{flex:1;height:100%;position:relative;display:flex;align-items:flex-end;justify-content:center}
+.sc s{width:100%;background:var(--ln);transition:background .25s,transform .25s;transform-origin:bottom;animation:gv .9s ease both}
+@keyframes gv{from{transform:scaleY(0)}}
+.sc:hover s{background:var(--fa)}
+.sc.fc s{background:#2a2924}
+.sc.fc:hover s{background:var(--ac)}
+.sc b{position:absolute;left:-3px;right:-3px;height:1px;background:var(--ac);box-shadow:0 0 8px var(--ac)}
+.sc span{position:absolute;bottom:-24px;font-size:11px;color:var(--fa)}
+.fn{display:grid;grid-template-columns:230px 1fr 90px;gap:18px;align-items:center;padding:11px 8px;border-bottom:1px solid var(--ln);font-size:14px;color:var(--mu);transition:background .25s}
+.fn:hover{background:#0b0b0a;color:var(--ink)}
+.fn:first-child{border-top:1px solid var(--ln)}
+.fn i{display:block;height:5px;background:var(--fa);animation:gr .8s ease both}
+.fn:hover i{background:var(--ac)}
+.fn em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.st{border-bottom:1px solid var(--ln)}
+.st>button{display:grid;grid-template-columns:48px 1fr 24px;gap:10px;width:100%;padding:22px 4px;align-items:baseline;transition:background .25s,padding .25s}
+.st>button:hover{background:#0b0b0a;padding-left:12px}
+.st>button span{font-family:var(--se);color:var(--fa);font-size:18px}
+.st>button b{font-weight:400;font-size:17px}
+.st>button i{font-style:normal;color:var(--mu);transition:transform .3s;text-align:center}
+.st>button[aria-expanded=true] i{transform:rotate(45deg);color:var(--ac)}
+.pn{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.pn.o{grid-template-rows:1fr}
+.pn>div{overflow:hidden;padding-left:58px}
+.pn p{color:var(--mu);font-size:15px;margin:0 0 14px}
+.pn p:first-child{margin-top:4px}
+.pn u{display:block;text-decoration:none;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin-bottom:2px}
+.pn.o>div{padding-bottom:12px}
+.nt{list-style:none}
+.nt li{padding:13px 0 13px 22px;position:relative;color:var(--mu);font-size:15px;transition:color .25s,padding .25s}
+.nt li::before{content:"";position:absolute;left:0;top:24px;width:8px;height:1px;background:var(--ac);transition:width .25s}
+.nt li:hover{color:var(--ink);padding-left:30px}
+.nt li:hover::before{width:20px}
+#tip{position:fixed;z-index:20;max-width:300px;background:#0e0e0d;border:1px solid var(--fa);padding:9px 13px;font-size:13px;line-height:1.5;color:var(--ink);pointer-events:none;opacity:0;transition:opacity .15s}
+@media(max-width:680px){.pg{padding:90px 22px 70px}h1{font-size:30px}.hn{font-size:60px}.grid,.cg{grid-template-columns:1fr}.card+.card,.cc+.cc{border-left:0;border-top:1px solid var(--ln);padding-left:0}.xr,.fn{grid-template-columns:1fr 60px}.xr .tk,.fn i{grid-column:1/-1;order:3}.pn>div{padding-left:0}nav div{padding:14px 22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<nav><div id="nv"><a href="#brief">Brief</a><a href="#scope">Scope</a><a href="#trust">Accuracy</a><a href="#cap">The cap</a><a href="#season">Seasonality</a><a href="#journey">How we got here</a><a href="#limits">Limits</a></div><i id="bar"></i></nav>
+<main class="pg">
+<section id="brief" class="rv">
+<div class="ey">Demand planning brief &middot; cutoff <span id="co"></span></div>
+<h1>The planning figure for <span id="hm"></span> is</h1>
+<div class="tabs" id="tabs"></div>
+<div class="hn" id="hn">0</div>
+<div class="un">Units &middot; planning total</div>
+<div class="rb"><div id="band"></div><div id="mk"></div></div>
+<div class="mu" id="hr"></div>
+<p class="lede" style="margin-top:30px">This brief explains one number: what we expect to sell next, how far it can be trusted, and how we arrived at it. Pick a month to see its range. Hover or focus the underlined terms for plain definitions of terms like <span class="t" tabindex="0" data-tip="Forecasting past months using only the data available at the time, then comparing with what actually happened.">backtest</span> and <span class="t" tabindex="0" data-tip="A product-country combination that sold in one of the last three complete months.">active pair</span>.</p>
+<div class="grid" id="mc"></div>
+</section>
+
+<section id="scope" class="rv">
+<div class="ey">What the figure covers</div>
+<h2>Almost all of recent demand.</h2>
+<p class="lede"><span id="sp"></span>% of November 2011 demand came from products that had sold in one of the three months before it. The planning total follows that same group.</p>
+<div class="sb"><div id="sf"></div></div>
+<p class="mu">The rest comes from products that stopped selling. They are not forecast, so the total is slightly conservative if any of them return.</p>
+</section>
+
+<section id="trust" class="rv">
+<div class="ey">How far to trust it</div>
+<h2>Two kinds of accuracy, and why we published the less precise one.</h2>
+<p class="lede">A model can be right about each product and still wrong about the total. We tested both over three historical periods, for forecasts one, two and three months ahead.</p>
+<div class="tabs" id="mt"><button class="ch on" data-m="bias">Total <span class="t" data-tip="Forecast minus actual, as a share of actual. Negative means the forecast was too low.">bias</span></button><button class="ch" data-m="wape">Product-level <span class="t" data-tip="Weighted absolute percentage error: the total miss across products divided by total actual units. Lower is better.">error</span></button></div>
+<div class="tabs" id="ht" style="margin-top:0"><button class="ch on" data-h="0">1 month ahead</button><button class="ch" data-h="1">2 months ahead</button><button class="ch" data-h="2">3 months ahead</button></div>
+<div id="xr" style="margin-top:22px"></div>
+<p class="mu" id="xn" style="margin-top:20px"></p>
+<p class="mu">The published model is not the most precise per product. It is the one whose totals can be relied on. Two attempts to combine it with the precise model kept the totals but missed our product-level test by 6 to 13 points, against a limit of 3. Hover any row for a note.</p>
+</section>
+
+<section id="cap" class="rv">
+<div class="ey">The decision that mattered</div>
+<h2>Why the first totals were a third too low.</h2>
+<p class="lede">Very large orders were capped in training so they would not distort the model. That sharpened product-level forecasts, and removed the volume those orders carry.</p>
+<button class="sw" id="sw" role="switch" aria-checked="false"><i></i><span>Show what the capped model said</span></button>
+<div class="cg" id="cg"></div>
+<p class="mu">The capped figures come from the L1 model. With the same <span class="t" tabindex="0" data-tip="A model objective suited to skewed counts with many zeros. It predicts averages, so large orders still count.">Tweedie</span> model, removing the cap alone moved total bias from −21% to −3.5% one month ahead. An <span class="t" tabindex="0" data-tip="A model objective that predicts typical, median-like values. Strong for each product, but low on totals when demand is skewed.">L1</span> model predicts typical values, which suits products but not totals.</p>
+</section>
+
+<section id="season" class="rv">
+<div class="ey">A cross-check</div>
+<h2>Against past Decembers, Januaries and Februaries.</h2>
+<p class="lede">Average monthly units over the two complete years, for all products. The gold line marks our forecast for the same calendar month.</p>
+<div id="sb"></div>
+<p class="mu" id="sn" style="margin-top:50px"></p>
+<p class="mu">This is a sanity check, not a verdict. The averages cover all products and only two years, and longer horizons carried larger errors in backtesting, so read the later months with more caution.</p>
+</section>
+
+<section id="journey" class="rv">
+<div class="ey">How we got here</div>
+<h2>Nine steps, several of which corrected earlier ones.</h2>
+<p class="lede">First, what happened to the data: from the raw rows to the demand we forecast. Hover a bar for what was removed.</p>
+<div id="fn" style="margin:26px 0 40px"></div>
+<p class="lede">Then the work itself. Open any step to see what we did, what we found, and what it changed.</p>
+<button class="ch" id="ea" style="margin:6px 0 16px">Open all steps</button>
+<div id="tl"></div>
+</section>
+
+<section id="limits" class="rv">
+<div class="ey">What this does not tell you</div>
+<h2>Limits to keep in view.</h2>
+<ul class="nt">
+<li>Product-level quantity forecasts are not published. Their accuracy did not meet the criterion we set in advance. Price forecasts are not published either: their gain over the last observed price was small, and the rule behind it was chosen on the same data.</li>
+<li>The bias range comes from three test periods. It describes past behaviour, not a guarantee. The plausible range applies the full spread of historical bias across horizons to each month.</li>
+<li>The data ends in December 2011. Forecasts assume recent patterns continue.</li>
+<li>Seasonal patterns rest on two years of data.</li>
+<li>The 60-day window for later cancellations and the price rule were chosen by judgement and checked on the same data.</li>
+</ul>
+</section>
+
+</main>
+<div id="tip"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],f=n=>Math.round(n).toLocaleString("en-US"),
+MN=["January","February","March","April","May","June","July","August","September","October","November","December"],
+RM=matchMedia("(prefers-reduced-motion:reduce)").matches,
+D={gen:"2026-11-29",cut:"2011-11",scope:95.02,bias:[-3.474,-3.058,1.318],m:[["2011-12",374244,284859],["2012-01",300074,200484],["2012-02",249496,185671]]},
+X=[["Repeat last month",0,[74.5,84.1,93.4],[-0.7,-0.3,1.8],"Baseline. Unbiased in total, but the least accurate per product."],
+["Capped L1 model",0,[65.4,71.6,75.7],[-34.7,-35.7,-31.6],"Best per product, but 32 to 36% too low in total. Not published."],
+["Tweedie, no cap",1,[69.3,79.3,85.9],[-3.5,-3.1,1.3],"Published. Close to actual in total, 4 to 10 points worse per product than the capped L1 model."],
+["Reconciled, additive",0,[71.2,79.9,85.9],[-3.5,-3.1,1.3],"Same total as the Tweedie model. Failed the product-level test."],
+["Reconciled, scaled",0,[73.2,82.5,88.9],[-3.5,-3.1,1.3],"Same total as the Tweedie model. Failed the product-level test."]],
+S=[348950,328984,447411,334116,387690,387450,364353,399111,570589,604679,722630,388166],
+FN=[["Raw rows",1067371,"Both sheets, as supplied."],["After duplicates removed",1033036,"34,335 exact duplicates removed."],["Valid product sales",1001577,"31,459 rows removed: cancellations, returns, non-product codes, zero prices."],["After later cancellations",997465,"4,112 sales cancelled later by the same customer."],["Complete months only",972746,"24,719 rows from partial December 2011 set aside."]],
+T=[["Inspect the data","Read both sheets and checked types, dates, duplicates, missing values, cancellations, prices and product codes.","1,067,371 rows. 34,335 exact duplicates. 22.8% of rows have no customer. 6,093 rows are fees or adjustments, not goods. 1,214 product codes carry several descriptions.","Product code, not description, became the product key."],
+["Clean without deleting","Removed exact duplicates. Flagged everything else instead of dropping it, so each decision stays traceable.","1,637 orders were reversed within the hour, and 4,112 more were cancelled later by the same customer (192,369 units). The return rate fell from 8.8% to 0.8% once these and zero-price lines were handled.","Reversed orders no longer count as demand. Cleaning was re-run as checks exposed gaps."],
+["Understand demand","Summarised 24 complete months, December 2009 to November 2011, using only the demand definition.","£18.6M and 10.6M units. The UK is 85% of revenue and 293 products make up half. 46% of product-country pairs sold in only one month.","A shared model across products was needed, since most pairs have too little history alone."],
+["Build the monthly panel","One row per product, country and month, from a pair’s first to its last sale.","204,855 rows across 27,815 pairs. 40.8% are genuine zeros inside a selling period. Months outside it are left out.","Zero demand and “not on sale” are kept apart."],
+["Engineer features from the past","Built 27 inputs: recent sales, sales history, prices, returns, product-wide demand and calendar.","A leakage check on 2,000 random rows found zero mismatches. 13.6% of rows are a pair’s first month, with no history.","Every input uses only months before the one being forecast."],
+["Test models against baselines","Compared Random Forest, XGBoost and LightGBM with simple baselines on three chronological folds.","At first none beat repeating last month (about 75% error). Switching to an L1 objective cut error to 65.8%, which is 12% better.","The objective mattered more than the algorithm."],
+["Forecast each horizon directly","One model per horizon (1, 2 and 3 months), so later forecasts never build on earlier predictions.","11,326 pairs were active and 16,489 had stopped selling. Error was 66.6%, 72.7% and 76.9%, against 75.3%, 84.7% and 93.7% for repeating last month.","Only active pairs are forecast. Inactive ones are listed, not hidden."],
+["Investigate the low totals","Compared forecast totals with actuals on active pairs.","The capped L1 model was about 35% too low in total. Removing the cap and using a Tweedie objective brought bias to −3.5%. December rose from 284,859 to 374,244 units.","The first totals were replaced. A selection rule had favoured the biased model, so we changed it."],
+["Try to combine, then stop","Used the precise model for product shares and the unbiased model for totals, by scaling and by adding.","Both kept the totals and failed our product-level test by 5.8 to 13.2 points, against a limit of 3.","We publish monthly totals only and keep product-level figures internal."]];
+let mi=0,mt="bias",hz=0,cp=false;
+const ml=ym=>MN[+ym.slice(5)-1]+" "+ym.slice(0,4),
+rg=u=>{const b=D.bias.map(x=>x/100);return[u/(1+Math.max(...b)),u/(1+Math.min(...b))]};
+function ct(el,to){if(RM){el.textContent=f(to);return}const a=+el.dataset.v||0,t0=performance.now();el.dataset.v=to;(function s(t){const p=Math.min(1,(t-t0)/800),e=1-Math.pow(1-p,3);el.textContent=f(a+(to-a)*e);if(p<1)requestAnimationFrame(s)})(t0)}
+function sel(i){mi=i;const[ym,u]=D.m[i],[lo,hi]=rg(u),a=lo*.985,b=hi*1.015,p=x=>(x-a)/(b-a)*100;
+$("#hm").textContent=ml(ym);ct($("#hn"),u);$("#hr").textContent="Plausible actual range: "+f(lo)+" to "+f(hi)+" units";
+$("#band").style.left=p(lo)+"%";$("#band").style.width=p(hi)-p(lo)+"%";$("#mk").style.left=p(u)+"%";
+$$(".tab").forEach((t,j)=>t.classList.toggle("on",j==i));$$("#mc .card").forEach((c,j)=>c.classList.toggle("on",j==i))}
+function ex(){$("#xr").innerHTML=X.map(r=>{const v=(mt=="bias"?r[3]:r[2])[hz];let st;
+if(mt=="bias"){const w=Math.abs(v)/40*50;st=`left:${v<0?50-w:50}%;width:${w}%;--o:${v<0?"right":"left"}`}else st=`left:0;width:${v}%`;
+return`<div class="xr${r[1]?" pub":""}" data-tip="${r[4]}"><span>${r[0]}${r[1]?"<b>published</b>":""}</span><i class="tk">${mt=="bias"?"<u></u>":""}<s style="${st}"></s></i><em>${mt=="bias"&&v>0?"+":""}${v.toFixed(1)}%</em></div>`}).join("");
+$("#xn").textContent=mt=="bias"?"Total bias on active pairs. Zero is perfect. Bars to the left mean the forecast was too low.":"Product-level error: how far each product-country forecast misses, weighted by volume. Shorter is better."}
+function cap(){$("#sw").setAttribute("aria-checked",cp);$("#cg").innerHTML=D.m.map(m=>{const u=cp?m[2]:m[1];const d=m[2]&&m[1]?(m[2]/m[1]-1)*100:null;
+return`<div class="cc"><div class="mo">${ml(m[0])}</div><div class="vl">${u==null?"n/a":f(u)}</div><div class="rg">${cp?(d==null?"not in the loaded file":d.toFixed(0)+"% versus published"):"published planning total"}</div></div>`}).join("")}
+function se(){const mx=760000,g=[];$("#sb").innerHTML=S.map((v,i)=>{const k=D.m.findIndex(m=>+m[0].slice(5)==i+1);let mk="",t=MN[i]+": average "+f(v)+" units";
+if(k>-1){const u=D.m[k][1],d=(u/v-1)*100;mk=`<b style="bottom:${u/mx*100}%"></b>`;t+=". Forecast "+f(u)+", "+d.toFixed(1)+"% versus average";g.push(MN[i]+" "+d.toFixed(1)+"%")}
+return`<div class="sc${k>-1?" fc":""}" data-tip="${t}" tabindex="0"><s style="height:${v/mx*100}%"></s>${mk}<span>${MN[i].slice(0,3)}</span></div>`}).join("");
+$("#sn").textContent="Forecast versus the two-year average for that month: "+g.join(", ")+"."}
+function render(){$("#co").textContent=ml(D.cut);$("#sp").textContent=D.scope.toFixed(2);
+$("#tabs").innerHTML=D.m.map((m,i)=>`<button class="tab" data-i="${i}">${ml(m[0])}</button>`).join("");
+$("#mc").innerHTML=D.m.map((m,i)=>{const[l,h]=rg(m[1]);return`<button class="card" data-i="${i}"><div class="mo">${ml(m[0])}</div><div class="vl">${f(m[1])}</div><div class="rg">${f(l)} to ${f(h)}</div></button>`}).join("");
+sel(Math.min(mi,D.m.length-1));ex();cap();se();requestAnimationFrame(()=>$("#sf").style.width=D.scope+"%")}
+$("#fn").innerHTML=FN.map((r,i)=>`<div class="fn" data-tip="${r[2]}"><span>${r[0]}</span><i style="width:${r[1]/1067371*100}%;animation-delay:${i*.1}s"></i><em>${f(r[1])}</em></div>`).join("");
+$("#tl").innerHTML=T.map((t,i)=>`<div class="st"><button aria-expanded="false" aria-controls="p${i}"><span>${String(i+1).padStart(2,"0")}</span><b>${t[0]}</b><i>+</i></button><div class="pn" id="p${i}"><div><p><u>What we did</u>${t[1]}</p><p><u>What we found</u>${t[2]}</p><p><u>What it changed</u>${t[3]}</p></div></div></div>`).join("");
+function tg(b,o){b.setAttribute("aria-expanded",o);$("#"+b.getAttribute("aria-controls")).classList.toggle("o",o)}
+document.addEventListener("click",e=>{let t;
+if(t=e.target.closest("[data-i]"))sel(+t.dataset.i);
+else if(t=e.target.closest("#mt [data-m]")){mt=t.dataset.m;$$("#mt .ch").forEach(c=>c.classList.toggle("on",c==t));ex()}
+else if(t=e.target.closest("#ht [data-h]")){hz=+t.dataset.h;$$("#ht .ch").forEach(c=>c.classList.toggle("on",c==t));ex()}
+else if(e.target.closest("#sw")){cp=!cp;cap()}
+else if(t=e.target.closest(".st>button"))tg(t,t.getAttribute("aria-expanded")!="true");
+else if(e.target.closest("#ea")){const o=$("#ea").dataset.o!="1";$$(".st>button").forEach(b=>tg(b,o));$("#ea").dataset.o=o?1:0;$("#ea").textContent=o?"Close all steps":"Open all steps"}});
+const tip=$("#tip");
+function showTip(t,x,y){tip.textContent=t.dataset.tip;tip.style.opacity=1;tip.style.left=Math.max(8,Math.min(x+14,innerWidth-tip.offsetWidth-10))+"px";tip.style.top=Math.min(y+18,innerHeight-tip.offsetHeight-10)+"px"}
+document.addEventListener("pointermove",e=>{document.body.style.setProperty("--gx",e.clientX+"px");document.body.style.setProperty("--gy",e.clientY+"px");
+const c=e.target.closest(".card");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--x",e.clientX-r.left+"px");c.style.setProperty("--y",e.clientY-r.top+"px")}
+const t=e.target.closest("[data-tip]");t?showTip(t,e.clientX,e.clientY):tip.style.opacity=0});
+document.addEventListener("focusin",e=>{const t=e.target.closest("[data-tip]");if(t){const r=t.getBoundingClientRect();showTip(t,r.left,r.bottom)}});
+document.addEventListener("focusout",()=>tip.style.opacity=0);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+$$(".rv").forEach(s=>io.observe(s));
+const secs=$$("section"),links=$$("#nv a");let tk=0;
+addEventListener("scroll",()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const h=document.documentElement.scrollHeight-innerHeight;$("#bar").style.width=(h>0?scrollY/h*100:0)+"%";
+let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<140)k=i});links.forEach((a,i)=>a.classList.toggle("on",i==k))})},{passive:true});
+
+render();
+</script></body></html>

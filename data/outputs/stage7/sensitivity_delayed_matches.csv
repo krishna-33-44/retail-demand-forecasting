@@ -1,0 +1,3 @@
+﻿definition,fold,n_rows,mae,wape_percent,mase
+demand (delayed matches excluded),fold_3,29691,43.8754,63.0623,1.1273
+all sales (delayed matches kept),fold_3,29834,43.9837,62.9718,1.1074

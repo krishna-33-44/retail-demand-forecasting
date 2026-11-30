@@ -1,0 +1,20 @@
+﻿step,rule,rows_affected,rows_remaining,action
+1,Combine both sheets,1067371,1067371.0,none
+2,Exact duplicates on raw values (should match Stage 1),34335,1067371.0,informational
+3,Exact duplicates after whitespace standardisation (removed),34335,1033036.0,dropped
+3a,   of which the duplicated record appears in both sheets,22844,,included in step 3
+4,60-minute entry-then-cancel pair lines matched,3274,1033036.0,"flagged, excluded from sales and returns"
+5,"Delayed cancellation lines matched (60 days, same customer)",8224,1033036.0,"flagged, excluded from demand"
+6.1,is_cancellation: Invoice starts with C (cancellation or return). Kept.,19104,1033036.0,flagged
+6.2,"is_return_quantity: Quantity is negative, any invoice. Kept.",22496,1033036.0,flagged
+6.3,is_zero_price_return: Negative quantity with zero or negative price. Kept. Not a valid return.,3393,1033036.0,flagged
+6.4,is_entry_cancel_pair: Line matched to a 60-minute entry-then-cancel pair. Excluded from sales and returns.,3274,1033036.0,flagged
+6.5,"is_valid_return: Negative quantity, positive price, not a 60-minute pair.",17466,1033036.0,flagged
+6.6,is_product: StockCode is not a product code. Kept. Excluded from forecasting.,1027056,1033036.0,flagged
+6.7,has_customer_id: Customer ID missing. Kept. Delayed matching needs it.,797885,1033036.0,flagged
+6.8,has_valid_price: Unit price is zero or negative. Kept. Excluded from price averages.,1027017,1033036.0,flagged
+6.9,is_partial_month: Month only partly covered by the data. Excluded from training targets in Stage 4.,25247,1033036.0,flagged
+6.10,"is_sales_row: Product, positive quantity, positive price, not cancelled, not a 60-minute pair.",1001577,1033036.0,flagged
+6.11,"is_delayed_cancel_pair: Line matched to a delayed cancellation (same customer, product, quantity, within 60 days). Excluded from demand.",8224,1033036.0,flagged
+6.12,is_demand_sale: Sales row not reversed by a delayed cancellation. Basis for the forecasting target.,997465,1033036.0,flagged
+6.13,is_demand_return: Valid return not part of a delayed match. The return definition used for analysis.,13354,1033036.0,flagged

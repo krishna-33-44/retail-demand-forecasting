@@ -1,0 +1,173 @@
+STAGE 1 DATA QUALITY REPORT
+Generated: 2026-11-28T09:26:20
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+input_file: C:\Users\FLEX 5 67IN\OneDrive\Desktop\Dashboard\0\online_retail_II.xlsx
+sheets: Year 2009-2010, Year 2010-2011
+combined_rows: 1067371
+combined_columns: 8
+
+DATE RANGE
+----------------------------------------------------------------------
+combined_min_invoice_date: 2009-12-01 07:45:00
+combined_max_invoice_date: 2011-12-09 12:50:00
+distinct_calendar_months: 25
+
+SHEET OVERLAP
+----------------------------------------------------------------------
+sheet_a: Year 2009-2010
+sheet_b: Year 2010-2011
+unique_invoices_sheet_a: 28816
+unique_invoices_sheet_b: 25900
+invoice_numbers_in_both_sheets: 1088
+
+UNIQUE COUNTS
+----------------------------------------------------------------------
+unique_invoices: 53628
+unique_stockcodes: 5305
+unique_descriptions: 5698
+unique_customers: 5942
+unique_countries: 43
+unique_stockcode_country_pairs: 28805
+rows_missing_customer_id: 243007
+rows_missing_customer_id_percent: 22.7669
+
+DUPLICATES
+----------------------------------------------------------------------
+exact_duplicate_rows_excess: 34335
+rows_in_duplicate_groups: 67242
+duplicate_percent_of_rows: 3.2168
+
+QUANTITY
+----------------------------------------------------------------------
+quantity_missing: 0
+quantity_zero_rows: 0
+quantity_negative_rows: 22950
+quantity_negative_rows_with_C_invoice: 19493
+quantity_negative_rows_without_C_invoice: 3457
+quantity_positive_rows_with_C_invoice: 1
+quantity_min: -80995.0
+quantity_max: 80995.0
+quantity_positive_median: 3.0
+quantity_positive_p99: 108.0
+
+PRICE
+----------------------------------------------------------------------
+price_missing: 0
+price_zero_rows: 6202
+price_negative_rows: 5
+price_min: -53594.36
+price_max: 38970.0
+price_positive_median: 2.1
+
+CANCELLATIONS
+----------------------------------------------------------------------
+cancellation_rows: 19494
+cancellation_row_percent: 1.8264
+cancellation_unique_invoices: 8292
+cancellation_total_quantity: -490992.0
+
+STOCKCODES
+----------------------------------------------------------------------
+rows_with_non_standard_stockcode: 6093
+rows_with_non_standard_stockcode_percent: 0.5708
+unique_non_standard_stockcodes: 62
+
+DESCRIPTIONS
+----------------------------------------------------------------------
+rows_missing_description: 4382
+rows_missing_stockcode: 0
+descriptions_with_extra_whitespace: 213035
+stockcodes_with_multiple_descriptions: 1214
+rows_for_stockcodes_with_multiple_descriptions: 419619
+
+SHEET OVERVIEW
+----------------------------------------------------------------------
+         sheet   rows  columns    invoice_date_min    invoice_date_max  unparseable_invoice_dates
+Year 2009-2010 525461        8 2009-12-01 07:45:00 2010-12-09 20:01:00                          0
+Year 2010-2011 541910        8 2010-12-01 08:26:00 2011-12-09 12:50:00                          0
+
+SCHEMA SUMMARY
+----------------------------------------------------------------------
+         sheet      column          dtype  null_count  null_percent  distinct_values
+Year 2009-2010     Invoice         object           0        0.0000            28816
+Year 2009-2010   StockCode         object           0        0.0000             4632
+Year 2009-2010 Description         object        2928        0.5572             4681
+Year 2009-2010    Quantity          int64           0        0.0000              825
+Year 2009-2010 InvoiceDate datetime64[ns]           0        0.0000            25296
+Year 2009-2010       Price        float64           0        0.0000             1606
+Year 2009-2010 Customer ID        float64      107927       20.5395             4383
+Year 2009-2010     Country         object           0        0.0000               40
+Year 2010-2011     Invoice         object           0        0.0000            25900
+Year 2010-2011   StockCode         object           0        0.0000             4070
+Year 2010-2011 Description         object        1454        0.2683             4223
+Year 2010-2011    Quantity          int64           0        0.0000              722
+Year 2010-2011 InvoiceDate datetime64[ns]           0        0.0000            23260
+Year 2010-2011       Price        float64           0        0.0000             1630
+Year 2010-2011 Customer ID        float64      135080       24.9266             4372
+Year 2010-2011     Country         object           0        0.0000               38
+
+MISSING VALUES
+----------------------------------------------------------------------
+      column  missing_count  missing_percent
+     Invoice              0           0.0000
+   StockCode              0           0.0000
+ Description           4382           0.4105
+    Quantity              0           0.0000
+ InvoiceDate              0           0.0000
+       Price              0           0.0000
+ Customer ID         243007          22.7669
+     Country              0           0.0000
+source_sheet              0           0.0000
+
+NON-STANDARD STOCKCODES (TOP ROWS)
+----------------------------------------------------------------------
+   StockCode  row_count
+        POST       2122
+         DOT       1446
+           M       1421
+          C2        282
+           D        177
+           S        104
+BANK CHARGES        102
+      ADJUST         67
+   AMAZONFEE         43
+    DCGS0058         31
+gift_0001_20         29
+gift_0001_30         29
+   DCGSSGIRL         25
+    DCGSSBOY         23
+        PADS         19
+        CRUK         16
+gift_0001_10         16
+    DCGS0076         15
+     TEST001         15
+    DCGS0003         14
+... 42 more rows in the CSV file
+
+INCONSISTENT DESCRIPTIONS (TOP ROWS)
+----------------------------------------------------------------------
+StockCode  distinct_descriptions                                                                                                                       example_descriptions
+    20713                      9                                                                                 Found | JUMBO BAG OWLS | Marked as 23343 | found | missing
+    22734                      7                              Carton qnty was 216 not 144 as stat | FOUND | SET OF 6 RIBBONS VINTAGE CHRISTMAS | amazon | amazon adjustment
+    23084                      7         Amazon | RABBIT NIGHT LIGHT | add stock to allocate online orders | allocate stock for dotcom orders ta | for online retail orders
+    22423                      7                                                              REGENCY CAKESTAND 3 TIER | broken, uneven bottom | damaged | damages | faulty
+    21181                      7                                                 PLEASE ONE PERSON  METAL SIGN | PLEASE ONE PERSON METAL SIGN | adjustment | check | dotcom
+    22719                      6                            22467 | GUMBALL COATHOOK., BLACK & WHITE | GUMBALL MONOCHROME COAT RACK | sold as 22467 | wrong barcode (22467)
+    85175                      6                                                      ? sold as sets? | Amazon sold sets | CACTI T-LIGHT CANDLES | check | dotcom sold sets
+    21830                      6                                           ? | ASSORTED CREEPY CRAWLIES | MERCHANT CHANDLER CREDIT ERROR, STO | OOPS ! adjustment | damaged
+   47566B                      6         TEA TIME PARTY BUNTING | correct previous adjustment | incorrectly credited C550456 see 47 | missing | reverse previous adjustment
+   85123A                      5                    21733 mixed | ? | CREAM HANGING HEART T-LIGHT HOLDER | WHITE HANGING HEART T-LIGHT HOLDER | wrongly marked carton 22804
+    22502                      5     Donated to The Food Chain charity | PICNIC BASKET WICKER 60 PIECES | PICNIC BASKET WICKER SMALL | mailout | reverse 21/5/10 adjustment
+    22740                      5                                                                              ? | POLKA DOT PEN | POLKADOT PEN | POLKADOT PENS | adjustment
+    23131                      5                          ? | MISELTOE HEART WREATH CREAM | MISELTOE HEART WREATH WHITE | MISTLETOE HEART WREATH CREAM | had been put aside
+    23343                      5                                     20713 | 20713 wrongly marked | JUMBO BAG VINTAGE CHRISTMAS | came coded as 20713 | wrongly coded 20713
+   72807A                      5                                                             ???missing | AMAZON | SET/3 ROSE CANDLE IN JEWELLED BOX | damages | wet pallet
+    21843                      5                                                              RED RETROSPOT CAKE STAND | RETRO SPOT CAKE STAND | broken | damaged | smashed
+    85172                      5                                                 ?sold as sets? | Dotcom set | HYACINTH BULB T-LIGHT CANDLES | check | wrongly sold as sets
+    22501                      5                                Found | PICNIC BASKET WICKER LARGE | incorrectly put back into stock | mailout | reverse 21/5/10 adjustment
+    22344                      4     PARTY PIZZA DISH PINK POLKADOT | PARTY PIZZA DISH PINK RETROSPOT | PARTY PIZZA DISH PINK WHITE SPOT | PARTY PIZZA DISH PINK+WHITE SPOT
+    22346                      4 PARTY PIZZA DISH GREEN POLKADOT | PARTY PIZZA DISH GREEN RETROSPOT | PARTY PIZZA DISH GREEN WHITE SPOT | PARTY PIZZA DISH GREEN+WHITE SPOT
+... 1194 more rows in the CSV file

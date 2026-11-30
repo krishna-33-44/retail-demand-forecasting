@@ -1,0 +1,14 @@
+﻿flag,true_rows,true_percent
+is_cancellation,19104,1.8493
+is_return_quantity,22496,2.1777
+is_zero_price_return,3393,0.3284
+is_entry_cancel_pair,3274,0.3169
+is_valid_return,17466,1.6907
+is_product,1027056,99.4211
+has_customer_id,797885,77.2369
+has_valid_price,1027017,99.4173
+is_partial_month,25247,2.444
+is_sales_row,1001577,96.9547
+is_delayed_cancel_pair,8224,0.7961
+is_demand_sale,997465,96.5567
+is_demand_return,13354,1.2927

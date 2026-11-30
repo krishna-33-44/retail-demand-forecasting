@@ -1,0 +1,21 @@
+﻿invoice,stock_code,canonical_description,quantity,unit_price,revenue,country,invoice_date,is_cancellation,is_product,is_partial_month
+A506401,B,Adjust bad debt,1,-53594.36,-53594.36,United Kingdom,2010-04-29 13:36:00,False,False,False
+A516228,B,Adjust bad debt,1,-44031.79,-44031.79,United Kingdom,2010-07-19 11:24:00,False,False,False
+C556445,M,Manual,-1,38970.0,-38970.0,United Kingdom,2011-06-10 15:31:00,True,False,False
+A528059,B,Adjust bad debt,1,-38925.87,-38925.87,United Kingdom,2010-10-20 12:04:00,False,False,False
+C512770,M,Manual,-1,25111.09,-25111.09,United Kingdom,2010-06-17 16:52:00,True,False,False
+512771,M,Manual,1,25111.09,25111.09,United Kingdom,2010-06-17 16:53:00,False,False,False
+C520667,BANK CHARGES,Bank Charges,-1,18910.69,-18910.69,United Kingdom,2010-08-27 13:42:00,True,False,False
+C580605,AMAZONFEE,AMAZON FEE,-1,17836.46,-17836.46,United Kingdom,2011-12-05 11:36:00,True,False,True
+C540117,AMAZONFEE,AMAZON FEE,-1,16888.02,-16888.02,United Kingdom,2011-01-05 09:55:00,True,False,False
+C540118,AMAZONFEE,AMAZON FEE,-1,16453.71,-16453.71,United Kingdom,2011-01-05 09:57:00,True,False,False
+C537630,AMAZONFEE,AMAZON FEE,-1,13541.33,-13541.33,United Kingdom,2010-12-07 15:04:00,True,False,False
+537632,AMAZONFEE,AMAZON FEE,1,13541.33,13541.33,United Kingdom,2010-12-07 15:08:00,False,False,False
+C537651,AMAZONFEE,AMAZON FEE,-1,13541.33,-13541.33,United Kingdom,2010-12-07 15:49:00,True,False,False
+C537644,AMAZONFEE,AMAZON FEE,-1,13474.79,-13474.79,United Kingdom,2010-12-07 15:34:00,True,False,False
+C580604,AMAZONFEE,AMAZON FEE,-1,11586.5,-11586.5,United Kingdom,2011-12-05 11:35:00,True,False,True
+A563185,B,Adjust bad debt,1,11062.06,11062.06,United Kingdom,2011-08-12 14:50:00,False,False,False
+A563186,B,Adjust bad debt,1,-11062.06,-11062.06,United Kingdom,2011-08-12 14:51:00,False,False,False
+A563187,B,Adjust bad debt,1,-11062.06,-11062.06,United Kingdom,2011-08-12 14:52:00,False,False,False
+C502262,M,Manual,-1,10953.5,-10953.5,United Kingdom,2010-03-23 15:20:00,True,False,False
+502263,M,Manual,1,10953.5,10953.5,United Kingdom,2010-03-23 15:22:00,False,False,False

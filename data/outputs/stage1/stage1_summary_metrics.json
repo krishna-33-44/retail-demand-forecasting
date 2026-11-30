@@ -1,0 +1,73 @@
+{
+  "dataset": {
+    "input_file": "C:\\Users\\FLEX 5 67IN\\OneDrive\\Desktop\\Dashboard\\0\\online_retail_II.xlsx",
+    "sheets": "Year 2009-2010, Year 2010-2011",
+    "combined_rows": 1067371,
+    "combined_columns": 8
+  },
+  "date_range": {
+    "combined_min_invoice_date": "2009-12-01 07:45:00",
+    "combined_max_invoice_date": "2011-12-09 12:50:00",
+    "distinct_calendar_months": 25
+  },
+  "sheet_overlap": {
+    "sheet_a": "Year 2009-2010",
+    "sheet_b": "Year 2010-2011",
+    "unique_invoices_sheet_a": 28816,
+    "unique_invoices_sheet_b": 25900,
+    "invoice_numbers_in_both_sheets": 1088
+  },
+  "unique_counts": {
+    "unique_invoices": 53628,
+    "unique_stockcodes": 5305,
+    "unique_descriptions": 5698,
+    "unique_customers": 5942,
+    "unique_countries": 43,
+    "unique_stockcode_country_pairs": 28805,
+    "rows_missing_customer_id": 243007,
+    "rows_missing_customer_id_percent": 22.7669
+  },
+  "duplicates": {
+    "exact_duplicate_rows_excess": 34335,
+    "rows_in_duplicate_groups": 67242,
+    "duplicate_percent_of_rows": 3.2168
+  },
+  "quantity": {
+    "quantity_missing": 0,
+    "quantity_zero_rows": 0,
+    "quantity_negative_rows": 22950,
+    "quantity_negative_rows_with_C_invoice": 19493,
+    "quantity_negative_rows_without_C_invoice": 3457,
+    "quantity_positive_rows_with_C_invoice": 1,
+    "quantity_min": -80995.0,
+    "quantity_max": 80995.0,
+    "quantity_positive_median": 3.0,
+    "quantity_positive_p99": 108.0
+  },
+  "price": {
+    "price_missing": 0,
+    "price_zero_rows": 6202,
+    "price_negative_rows": 5,
+    "price_min": -53594.36,
+    "price_max": 38970.0,
+    "price_positive_median": 2.1
+  },
+  "cancellations": {
+    "cancellation_rows": 19494,
+    "cancellation_row_percent": 1.8264,
+    "cancellation_unique_invoices": 8292,
+    "cancellation_total_quantity": -490992.0
+  },
+  "stockcodes": {
+    "rows_with_non_standard_stockcode": 6093,
+    "rows_with_non_standard_stockcode_percent": 0.5708,
+    "unique_non_standard_stockcodes": 62
+  },
+  "descriptions": {
+    "rows_missing_description": 4382,
+    "rows_missing_stockcode": 0,
+    "descriptions_with_extra_whitespace": 213035,
+    "stockcodes_with_multiple_descriptions": 1214,
+    "rows_for_stockcodes_with_multiple_descriptions": 419619
+  }
+}

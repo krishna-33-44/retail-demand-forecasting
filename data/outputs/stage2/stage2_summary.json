@@ -1,0 +1,57 @@
+{
+  "input_file": "C:\\Users\\FLEX 5 67IN\\OneDrive\\Desktop\\Dashboard\\0\\online_retail_II.xlsx",
+  "rows_raw": 1067371,
+  "raw_exact_duplicates": 34335,
+  "duplicate_statistics": {
+    "rows_before": 1067371,
+    "excess_duplicates_removed": 34335,
+    "excess_duplicates_removed_cross_sheet": 22844,
+    "rows_after": 1033036
+  },
+  "pair_statistics": {
+    "pair_window_minutes": 60,
+    "candidate_pairs_in_window_before_matching": 1840,
+    "pairs_matched": 1637,
+    "cancellation_lines_in_pairs": 1637,
+    "sales_lines_in_pairs": 1637,
+    "median_gap_minutes": 13.0,
+    "max_gap_minutes": 60.0,
+    "pairs_within_10_minutes": 681
+  },
+  "delayed_statistics": {
+    "window_days": 60,
+    "candidate_pairs_before_matching": 4735,
+    "pairs_matched": 4112,
+    "return_lines_matched": 4112,
+    "sale_lines_matched": 4112,
+    "units_matched": 192369,
+    "customers_with_matches": 1249,
+    "median_gap_days": 11.877,
+    "share_of_matches_under_1_day_percent": 8.07,
+    "share_of_matches_30_to_60_days_percent": 20.53,
+    "share_of_matches_with_quantity_12_or_less_percent": 79.33
+  },
+  "partial_months": [
+    "2011-12"
+  ],
+  "rows_cleaned": 1033036,
+  "sales_rows": 1001577,
+  "valid_return_rows": 17466,
+  "demand_sale_rows": 997465,
+  "demand_return_rows": 13354,
+  "flag_counts": {
+    "is_cancellation": 19104,
+    "is_return_quantity": 22496,
+    "is_zero_price_return": 3393,
+    "is_entry_cancel_pair": 3274,
+    "is_valid_return": 17466,
+    "is_product": 1027056,
+    "has_customer_id": 797885,
+    "has_valid_price": 1027017,
+    "is_partial_month": 25247,
+    "is_sales_row": 1001577,
+    "is_delayed_cancel_pair": 8224,
+    "is_demand_sale": 997465,
+    "is_demand_return": 13354
+  }
+}

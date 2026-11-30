@@ -1,0 +1,135 @@
+{
+  "generated": "2026-11-29T11:00:39",
+  "scope": "Planning totals cover demand from product-country pairs that sold in the three complete months before the cutoff. They do not include the rest of the business.",
+  "cutoff_month": "2011-11",
+  "forecasts": [
+    {
+      "month": "2011-12",
+      "planning_units": 374244,
+      "plausible_actual_range_units": [
+        369376,
+        387713
+      ]
+    },
+    {
+      "month": "2012-01",
+      "planning_units": 300074,
+      "plausible_actual_range_units": [
+        296170,
+        310874
+      ]
+    },
+    {
+      "month": "2012-02",
+      "planning_units": 249496,
+      "plausible_actual_range_units": [
+        246250,
+        258475
+      ]
+    }
+  ],
+  "history_all_pairs": [
+    {
+      "month": "2009-12",
+      "units_all_pairs": 422171
+    },
+    {
+      "month": "2010-01",
+      "units_all_pairs": 388651
+    },
+    {
+      "month": "2010-02",
+      "units_all_pairs": 375921
+    },
+    {
+      "month": "2010-03",
+      "units_all_pairs": 521819
+    },
+    {
+      "month": "2010-04",
+      "units_all_pairs": 361741
+    },
+    {
+      "month": "2010-05",
+      "units_all_pairs": 383719
+    },
+    {
+      "month": "2010-06",
+      "units_all_pairs": 392710
+    },
+    {
+      "month": "2010-07",
+      "units_all_pairs": 332511
+    },
+    {
+      "month": "2010-08",
+      "units_all_pairs": 381806
+    },
+    {
+      "month": "2010-09",
+      "units_all_pairs": 576256
+    },
+    {
+      "month": "2010-10",
+      "units_all_pairs": 608180
+    },
+    {
+      "month": "2010-11",
+      "units_all_pairs": 705656
+    },
+    {
+      "month": "2010-12",
+      "units_all_pairs": 354161
+    },
+    {
+      "month": "2011-01",
+      "units_all_pairs": 309249
+    },
+    {
+      "month": "2011-02",
+      "units_all_pairs": 282047
+    },
+    {
+      "month": "2011-03",
+      "units_all_pairs": 373003
+    },
+    {
+      "month": "2011-04",
+      "units_all_pairs": 306490
+    },
+    {
+      "month": "2011-05",
+      "units_all_pairs": 391661
+    },
+    {
+      "month": "2011-06",
+      "units_all_pairs": 382190
+    },
+    {
+      "month": "2011-07",
+      "units_all_pairs": 396194
+    },
+    {
+      "month": "2011-08",
+      "units_all_pairs": 416415
+    },
+    {
+      "month": "2011-09",
+      "units_all_pairs": 564922
+    },
+    {
+      "month": "2011-10",
+      "units_all_pairs": 601178
+    },
+    {
+      "month": "2011-11",
+      "units_all_pairs": 739603
+    }
+  ],
+  "scope_coverage": {
+    "reference_month": "2011-11",
+    "total_units_all_pairs": 739603,
+    "units_from_pairs_active_before": 702734,
+    "active_share_percent": 95.02
+  }
+}

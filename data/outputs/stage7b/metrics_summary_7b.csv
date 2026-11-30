@@ -1,0 +1,17 @@
+﻿target,target_version,subset,model,mae_mean,mae_std,rmse_mean,rmse_std,wape_percent_mean,wape_percent_std,mase_mean,mase_std
+y_avg_unit_price,raw,common_last_price,last_observed_price,0.3674,0.0673,1.7994,0.5748,11.1582,1.7068,,
+y_avg_unit_price,raw,common_last_price,lightgbm_l1_change,0.3535,0.0627,1.7387,0.5863,10.7365,1.5692,,
+y_avg_unit_price,raw,common_last_price,lightgbm_l2_change,0.424,0.0671,1.7474,0.5851,12.8807,1.6375,,
+y_avg_unit_price,raw,common_last_price,random_forest_change,0.3957,0.0646,1.7192,0.5869,12.02,1.5847,,
+y_quantity_sold,capped,common_lag12_lag1,last_value,44.0816,0.327,184.2809,33.2172,86.5145,14.3534,1.0712,0.0784
+y_quantity_sold,capped,common_lag12_lag1,lightgbm_l1,30.3366,1.0557,79.3307,3.1405,59.3394,7.3657,0.7385,0.0851
+y_quantity_sold,capped,common_lag12_lag1,lightgbm_l2,35.5267,5.1361,78.3518,5.7331,70.4824,21.125,0.8586,0.0552
+y_quantity_sold,capped,common_lag12_lag1,lightgbm_tweedie,32.1238,1.7463,75.8878,1.2408,63.2806,13.4177,0.7792,0.0205
+y_quantity_sold,capped,common_lag12_lag1,rolling_mean_3,43.6404,5.2233,166.8784,41.2397,86.4108,23.8199,1.0557,0.0414
+y_quantity_sold,capped,common_lag12_lag1,seasonal_naive,59.0068,5.4465,245.6806,23.2297,114.8918,7.6715,1.4397,0.2481
+y_quantity_sold,raw,common_lag12_lag1,last_value,45.1954,0.1445,180.5495,24.6891,74.7635,13.6571,1.0987,0.0921
+y_quantity_sold,raw,common_lag12_lag1,lightgbm_l1,40.1628,4.2762,174.2076,25.654,65.8008,5.2728,0.9804,0.1826
+y_quantity_sold,raw,common_lag12_lag1,lightgbm_l2,45.2772,1.9824,173.2162,20.1789,75.2258,17.2017,1.0987,0.0405
+y_quantity_sold,raw,common_lag12_lag1,lightgbm_tweedie,41.9136,1.4593,172.8852,21.9005,69.1307,10.4724,1.0202,0.1176
+y_quantity_sold,raw,common_lag12_lag1,rolling_mean_3,45.2911,3.9647,172.4318,22.999,75.5534,20.4861,1.097,0.0076
+y_quantity_sold,raw,common_lag12_lag1,seasonal_naive,57.9748,3.1947,226.9469,4.7214,95.4408,12.5391,1.4124,0.1913

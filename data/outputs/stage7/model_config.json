@@ -1,0 +1,63 @@
+{
+  "quantity_cap_all_months": 812.0,
+  "cap_quantile": 0.99,
+  "feature_columns": [
+    "lag_qty_1",
+    "lag_qty_3",
+    "lag_qty_6",
+    "lag_qty_12",
+    "roll_mean_qty_3",
+    "roll_std_qty_3",
+    "roll_mean_qty_6",
+    "roll_std_qty_6",
+    "roll_mean_qty_12",
+    "roll_std_qty_12",
+    "sold_share_last_6",
+    "sold_share_last_12",
+    "months_since_first_sale",
+    "months_since_last_sale",
+    "cumulative_sold_months",
+    "lag_revenue_1",
+    "lag_price_1",
+    "last_observed_price",
+    "roll_mean_price_6",
+    "lag_return_units_1",
+    "roll_mean_return_units_3",
+    "product_qty_lag_1",
+    "product_qty_roll_mean_3",
+    "country_code",
+    "month_of_year",
+    "quarter",
+    "is_q4"
+  ],
+  "selected_quantity_model": "lightgbm",
+  "selected_price_model": "random_forest",
+  "folds": [
+    {
+      "name": "fold_1",
+      "train_end": "2010-05",
+      "test_start": "2010-06",
+      "test_end": "2010-11"
+    },
+    {
+      "name": "fold_2",
+      "train_end": "2010-11",
+      "test_start": "2010-12",
+      "test_end": "2011-05"
+    },
+    {
+      "name": "fold_3",
+      "train_end": "2011-05",
+      "test_start": "2011-06",
+      "test_end": "2011-11"
+    }
+  ],
+  "models_saved": [
+    "quantity_random_forest.joblib",
+    "quantity_xgboost.joblib",
+    "quantity_lightgbm.joblib",
+    "price_random_forest.joblib",
+    "price_xgboost.joblib",
+    "price_lightgbm.joblib"
+  ]
+}

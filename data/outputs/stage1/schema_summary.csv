@@ -1,0 +1,17 @@
+﻿sheet,column,dtype,null_count,null_percent,distinct_values
+Year 2009-2010,Invoice,object,0,0.0,28816
+Year 2009-2010,StockCode,object,0,0.0,4632
+Year 2009-2010,Description,object,2928,0.5572,4681
+Year 2009-2010,Quantity,int64,0,0.0,825
+Year 2009-2010,InvoiceDate,datetime64[ns],0,0.0,25296
+Year 2009-2010,Price,float64,0,0.0,1606
+Year 2009-2010,Customer ID,float64,107927,20.5395,4383
+Year 2009-2010,Country,object,0,0.0,40
+Year 2010-2011,Invoice,object,0,0.0,25900
+Year 2010-2011,StockCode,object,0,0.0,4070
+Year 2010-2011,Description,object,1454,0.2683,4223
+Year 2010-2011,Quantity,int64,0,0.0,722
+Year 2010-2011,InvoiceDate,datetime64[ns],0,0.0,23260
+Year 2010-2011,Price,float64,0,0.0,1630
+Year 2010-2011,Customer ID,float64,135080,24.9266,4372
+Year 2010-2011,Country,object,0,0.0,38

@@ -1,0 +1,41 @@
+STAGE 8B BIAS CHECK AND OBJECTIVE COMPARISON
+Generated: 2026-11-29T10:44:53
+==============================================================================
+
+POPULATION
+------------------------------------------------------------------------------
+Test rows for pairs active at the origin (months_since_last_sale <= 3).
+This matches the production forecast population.
+
+DECISION RULE (pre-specified)
+------------------------------------------------------------------------------
+Among models within 2 WAPE points of the best mean WAPE at a horizon,
+choose the one with the smallest absolute pooled bias.
+
+POOLED RESULTS BY HORIZON
+------------------------------------------------------------------------------
+ horizon                     model  sum_actual  sum_predicted  wape_percent_mean  mae_mean  pooled_bias_percent
+       1                last_value   7378096.0      7327042.0             74.532    49.552               -0.692
+       1        lightgbm_l1_capped   7378096.0      4820705.7             65.407    44.268              -34.662
+       1        lightgbm_l2_capped   7378096.0      6569043.6             74.474    49.268              -10.966
+       1   lightgbm_tweedie_capped   7378096.0      5829696.0             68.401    45.795              -20.986
+       1 lightgbm_tweedie_uncapped   7378096.0      7121771.3             69.292    45.600               -3.474
+       2                last_value   7055982.0      7038269.0             84.120    55.082               -0.251
+       2        lightgbm_l1_capped   7055982.0      4539756.2             71.631    48.105              -35.661
+       2        lightgbm_l2_capped   7055982.0      6369391.7             82.955    54.270               -9.731
+       2   lightgbm_tweedie_capped   7055982.0      5593995.9             76.508    50.605              -20.720
+       2 lightgbm_tweedie_uncapped   7055982.0      6840242.7             79.280    51.426               -3.058
+       3                last_value   6740925.0      6865195.0             93.365    60.128                1.844
+       3        lightgbm_l1_capped   6740925.0      4612171.1             75.727    50.211              -31.580
+       3        lightgbm_l2_capped   6740925.0      6573640.7             90.710    58.377               -2.482
+       3   lightgbm_tweedie_capped   6740925.0      5669581.7             82.718    53.888              -15.893
+       3 lightgbm_tweedie_uncapped   6740925.0      6829737.3             85.885    55.016                1.318
+
+CHOICE BY HORIZON
+------------------------------------------------------------------------------
+horizon 1: lightgbm_l1_capped
+horizon 2: lightgbm_l1_capped
+horizon 3: lightgbm_l1_capped
+
+Positive bias means forecasts exceed actuals. Negative bias means forecasts are too low.
+Compare lightgbm_tweedie_uncapped with lightgbm_tweedie_capped to isolate the effect of the cap.

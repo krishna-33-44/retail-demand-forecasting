@@ -1,0 +1,51 @@
+STAGE 8 DIRECT FORECAST REPORT
+Generated: 2026-11-29T09:36:57
+==============================================================================
+Cutoff month (last complete month): 2011-11
+Forecast months: 2011-12, 2012-01, 2012-02
+Strategy: direct. One model per horizon. No recursive use of predictions.
+Active rule: sold in one of the last 3 complete months.
+Price rule: model change applied when a pair has at least 3 sold months.
+
+BACKTEST SUMMARY (mean across folds)
+------------------------------------------------------------------------------
+  target          subset  horizon               model     mae     rmse  wape_percent
+   price     priced_rows        1 last_observed_price  0.3674   1.7994       11.1582
+   price     priced_rows        1        model_routed  0.3476   1.7494       10.5571
+   price     priced_rows        1       model_ungated  0.3535   1.7387       10.7365
+   price     priced_rows        2 last_observed_price  0.4208   2.0398       12.8637
+   price     priced_rows        2        model_routed  0.3973   1.9808       12.1526
+   price     priced_rows        2       model_ungated  0.4034   1.9652       12.3366
+   price     priced_rows        3 last_observed_price  0.4541   2.2067       13.9416
+   price     priced_rows        3        model_routed  0.4282   2.1350       13.1527
+   price     priced_rows        3       model_ungated  0.4329   2.1075       13.2979
+quantity common_quantity        1          last_value 37.4851 165.0325       75.3422
+quantity common_quantity        1  lightgbm_l1_direct 33.7538 165.6940       66.6029
+quantity common_quantity        1      rolling_mean_3 37.4834 155.3094       76.4205
+quantity common_quantity        2          last_value 42.1583 184.3490       84.7017
+quantity common_quantity        2  lightgbm_l1_direct 37.1243 174.9310       72.7412
+quantity common_quantity        2      rolling_mean_3 41.7849 172.4276       84.6069
+quantity common_quantity        3          last_value 46.8867 208.2199       93.7001
+quantity common_quantity        3  lightgbm_l1_direct 39.5970 179.4335       76.9051
+quantity common_quantity        3      rolling_mean_3 45.3040 183.6589       90.7671
+
+ACTIVE AND EXCLUDED PAIRS
+------------------------------------------------------------------------------
+active pairs: 11,326
+inactive pairs (not forecast): 16,489
+
+FORECAST TOTALS BY MONTH (sum of quantity_forecast, active pairs)
+------------------------------------------------------------------------------
+forecast_month
+2011-12    284859.0
+2012-01    200483.0
+2012-02    185669.0
+
+PRICE METHOD SHARE (percent of forecast rows)
+------------------------------------------------------------------------------
+price_method
+model_change           61.49
+last_observed_price    38.51
+
+Forecast file: forecasts_2011-12_to_2012-02.csv
+Excluded pairs: excluded_pairs.csv

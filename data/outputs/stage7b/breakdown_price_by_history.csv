@@ -1,0 +1,13 @@
+﻿history_bucket,candidate,n_rows,mae,wape_percent
+1-2 sold months,pred_lightgbm_l2_change,16237,0.3206,9.683
+1-2 sold months,pred_lightgbm_l1_change,16237,0.2321,7.0104
+1-2 sold months,pred_random_forest_change,16237,0.2775,8.3807
+1-2 sold months,pred_last_observed_price,16237,0.2047,6.1835
+12+ sold months,pred_lightgbm_l2_change,21888,0.4387,14.9012
+12+ sold months,pred_lightgbm_l1_change,21888,0.3962,13.4581
+12+ sold months,pred_random_forest_change,21888,0.4308,14.6357
+12+ sold months,pred_last_observed_price,21888,0.4388,14.9069
+3-11 sold months,pred_lightgbm_l2_change,39255,0.4481,13.0166
+3-11 sold months,pred_lightgbm_l1_change,39255,0.3705,10.7622
+3-11 sold months,pred_random_forest_change,39255,0.4153,12.0615
+3-11 sold months,pred_last_observed_price,39255,0.3854,11.1937

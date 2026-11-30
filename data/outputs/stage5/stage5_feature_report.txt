@@ -1,0 +1,48 @@
+STAGE 5 FEATURE ENGINEERING REPORT
+Generated: 2026-11-28T15:46:24
+==============================================================================
+
+NO-LEAKAGE RULE
+------------------------------------------------------------------------------
+Every feature for month t uses only months before t. Targets are the y_ columns.
+Months before a pair's first sale are missing, not zero.
+
+TABLE
+------------------------------------------------------------------------------
+rows: 204855
+pairs: 27815
+feature_count: 23
+target_quantity_sold_mean: 51.5889
+target_avg_unit_price_available_rows: 121362
+
+MISSING RATE BY FEATURE (share of rows without history)
+------------------------------------------------------------------------------
+lag_qty_1: 13.58%
+lag_qty_3: 27.66%
+lag_qty_6: 45.57%
+lag_qty_12: 73.22%
+roll_mean_qty_3: 13.58%
+roll_std_qty_3: 20.87%
+roll_mean_qty_6: 13.58%
+roll_std_qty_6: 20.87%
+roll_mean_qty_12: 13.58%
+roll_std_qty_12: 20.87%
+sold_share_last_6: 13.58%
+sold_share_last_12: 13.58%
+months_since_first_sale: 0.0%
+months_since_last_sale: 13.58%
+cumulative_sold_months: 0.0%
+lag_revenue_1: 13.58%
+lag_price_1: 54.34%
+last_observed_price: 13.58%
+roll_mean_price_6: 22.73%
+lag_return_units_1: 13.58%
+roll_mean_return_units_3: 13.58%
+product_qty_lag_1: 2.24%
+product_qty_roll_mean_3: 2.24%
+
+LEAKAGE CHECK (independent recomputation on a random sample)
+------------------------------------------------------------------------------
+sample_size: 2000
+mismatches: {'lag_qty_3': 0, 'roll_mean_qty_6': 0, 'cumulative_sold_months': 0, 'sold_share_last_6': 0}
+passed: True

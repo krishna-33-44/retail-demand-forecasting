@@ -1,0 +1,78 @@
+STAGE 7B REFINEMENT REPORT
+Generated: 2026-11-28T16:09:19
+==============================================================================
+
+CHANGES FROM STAGE 7
+------------------------------------------------------------------------------
+1. Baselines are included in selection.
+2. Quantity learners: L2 (reference), L1, and Tweedie (power 1.5), trained on the capped target.
+3. Price learners predict the change from the last observed price, then add it back.
+4. Results broken down by sold months before each forecast month.
+
+PRE-SPECIFIED SELECTION RULE
+------------------------------------------------------------------------------
+Quantity: lowest mean WAPE across folds, raw actuals, common subset (baselines included).
+Price: lowest mean MAE across folds, common subset (baselines included).
+
+QUANTITY (mean across folds, raw actuals, common subset)
+------------------------------------------------------------------------------
+         target target_version            subset            model  mae_mean  mae_std  rmse_mean  rmse_std  wape_percent_mean  wape_percent_std  mase_mean  mase_std
+y_quantity_sold            raw common_lag12_lag1       last_value   45.1954   0.1445   180.5495   24.6891            74.7635           13.6571     1.0987    0.0921
+y_quantity_sold            raw common_lag12_lag1      lightgbm_l1   40.1628   4.2762   174.2076   25.6540            65.8008            5.2728     0.9804    0.1826
+y_quantity_sold            raw common_lag12_lag1      lightgbm_l2   45.2772   1.9824   173.2162   20.1789            75.2258           17.2017     1.0987    0.0405
+y_quantity_sold            raw common_lag12_lag1 lightgbm_tweedie   41.9136   1.4593   172.8852   21.9005            69.1307           10.4724     1.0202    0.1176
+y_quantity_sold            raw common_lag12_lag1   rolling_mean_3   45.2911   3.9647   172.4318   22.9990            75.5534           20.4861     1.0970    0.0076
+y_quantity_sold            raw common_lag12_lag1   seasonal_naive   57.9748   3.1947   226.9469    4.7214            95.4408           12.5391     1.4124    0.1913
+
+PRICE (mean across folds, common subset)
+------------------------------------------------------------------------------
+          target target_version            subset                model  mae_mean  mae_std  rmse_mean  rmse_std  wape_percent_mean  wape_percent_std  mase_mean  mase_std
+y_avg_unit_price            raw common_last_price  last_observed_price    0.3674   0.0673     1.7994    0.5748            11.1582            1.7068        NaN       NaN
+y_avg_unit_price            raw common_last_price   lightgbm_l1_change    0.3535   0.0627     1.7387    0.5863            10.7365            1.5692        NaN       NaN
+y_avg_unit_price            raw common_last_price   lightgbm_l2_change    0.4240   0.0671     1.7474    0.5851            12.8807            1.6375        NaN       NaN
+y_avg_unit_price            raw common_last_price random_forest_change    0.3957   0.0646     1.7192    0.5869            12.0200            1.5847        NaN       NaN
+
+SELECTED
+------------------------------------------------------------------------------
+Quantity: lightgbm_l1
+Price: lightgbm_l1_change
+
+COMPARISONS
+------------------------------------------------------------------------------
+lightgbm_l1 vs last_value on wape_percent: 65.8008 vs 74.7635 (-11.99%; negative is better)
+lightgbm_l1_change vs last_observed_price on mae: 0.3535 vs 0.3674 (-3.78%; negative is better)
+
+QUANTITY BY HISTORY BUCKET (WAPE %, raw actuals)
+------------------------------------------------------------------------------
+candidate         pred_last_value  pred_lightgbm_l1  pred_lightgbm_l2  pred_lightgbm_tweedie  pred_rolling_mean_3  pred_seasonal_naive
+history_bucket                                                                                                                        
+1-2 sold months          105.2189           99.9048          165.1234               116.1942             102.9097             162.7613
+12+ sold months           66.6421           59.9293           64.2954                61.2474              65.8923              86.5628
+3-11 sold months         110.7466           96.1177          120.6820               105.7566             114.1932             134.5433
+
+QUANTITY ROW COUNTS BY HISTORY BUCKET
+------------------------------------------------------------------------------
+history_bucket
+1-2 sold months      6489
+12+ sold months     24150
+3-11 sold months    24228
+
+PRICE BY HISTORY BUCKET (MAE)
+------------------------------------------------------------------------------
+candidate         pred_last_observed_price  pred_lightgbm_l1_change  pred_lightgbm_l2_change  pred_random_forest_change
+history_bucket                                                                                                         
+1-2 sold months                     0.2047                   0.2321                   0.3206                     0.2775
+12+ sold months                     0.4388                   0.3962                   0.4387                     0.4308
+3-11 sold months                    0.3854                   0.3705                   0.4481                     0.4153
+
+SENSITIVITY
+------------------------------------------------------------------------------
+Delayed-match sensitivity is unchanged by Stage 7b. See data\outputs\stage7\sensitivity_delayed_matches.csv.
+
+SAVED FINAL MODELS (trained on all complete months)
+------------------------------------------------------------------------------
+quantity_lightgbm_l1_7b.joblib
+quantity_lightgbm_tweedie_7b.joblib
+price_lightgbm_l2_change_7b.joblib
+price_lightgbm_l1_change_7b.joblib
+price_random_forest_change_7b.joblib

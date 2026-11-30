@@ -1,0 +1,19 @@
+﻿history_bucket,candidate,n_rows,mae,wape_percent
+1-2 sold months,pred_lightgbm_l2,6489,9.8736,165.1234
+1-2 sold months,pred_lightgbm_l1,6489,5.9738,99.9048
+1-2 sold months,pred_lightgbm_tweedie,6489,6.9478,116.1942
+1-2 sold months,pred_seasonal_naive,6489,9.7323,162.7613
+1-2 sold months,pred_last_value,6489,6.2916,105.2189
+1-2 sold months,pred_rolling_mean_3,6489,6.1535,102.9097
+12+ sold months,pred_lightgbm_l2,24150,78.153,64.2954
+12+ sold months,pred_lightgbm_l1,24150,72.8459,59.9293
+12+ sold months,pred_lightgbm_tweedie,24150,74.448,61.2474
+12+ sold months,pred_seasonal_naive,24150,105.2198,86.5628
+12+ sold months,pred_last_value,24150,81.0055,66.6421
+12+ sold months,pred_rolling_mean_3,24150,80.0941,65.8923
+3-11 sold months,pred_lightgbm_l2,24228,21.7281,120.682
+3-11 sold months,pred_lightgbm_l1,24228,17.3055,96.1177
+3-11 sold months,pred_lightgbm_tweedie,24228,19.0409,105.7566
+3-11 sold months,pred_seasonal_naive,24228,24.2238,134.5433
+3-11 sold months,pred_last_value,24228,19.9393,110.7466
+3-11 sold months,pred_rolling_mean_3,24228,20.5599,114.1932

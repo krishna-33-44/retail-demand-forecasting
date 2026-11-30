@@ -1,0 +1,7 @@
+{
+  "method": "reconciled",
+  "pair_shares": "lightgbm_l1 capped (Stage 8)",
+  "totals": "lightgbm tweedie power 1.5 uncapped",
+  "acceptance_pass": false,
+  "generated": "2026-11-29T10:50:36"
+}

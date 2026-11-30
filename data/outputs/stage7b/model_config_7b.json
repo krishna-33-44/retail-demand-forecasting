@@ -1,0 +1,19 @@
+{
+  "quantity_cap_all_months": 812.0,
+  "selected_quantity": "lightgbm_l1",
+  "selected_price": "lightgbm_l1_change",
+  "price_rule": "predicted price = last_observed_price + predicted change (for *_change models)",
+  "history_bins": [
+    "0 sold months",
+    "1-2 sold months",
+    "3-11 sold months",
+    "12+ sold months"
+  ],
+  "models_saved": [
+    "quantity_lightgbm_l1_7b.joblib",
+    "quantity_lightgbm_tweedie_7b.joblib",
+    "price_lightgbm_l2_change_7b.joblib",
+    "price_lightgbm_l1_change_7b.joblib",
+    "price_random_forest_change_7b.joblib"
+  ]
+}

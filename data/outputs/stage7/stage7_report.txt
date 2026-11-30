@@ -1,0 +1,118 @@
+STAGE 6 AND 7 MODELLING AND EVALUATION REPORT
+Generated: 2026-11-28T16:00:13
+==============================================================================
+
+SETUP
+------------------------------------------------------------------------------
+Chronological folds (each trains on months up to its cut-off, then tests the following months):
+  fold_1: train to 2010-05, test 2010-06 to 2010-11
+  fold_2: train to 2010-11, test 2010-12 to 2011-05
+  fold_3: train to 2011-05, test 2011-06 to 2011-11
+Quantity cap (training 99th percentile, fold-specific): see metrics_by_fold.csv
+Feature count: 27
+Hyperparameters are fixed. Nothing is tuned on the test folds.
+
+PRE-SPECIFIED SELECTION RULE
+------------------------------------------------------------------------------
+Quantity: lowest mean WAPE across folds, raw actuals, common subset.
+Price: lowest mean MAE across folds, common subset.
+
+QUANTITY (mean across folds, raw actuals)
+------------------------------------------------------------------------------
+         target target_version            subset            model  mae_mean  mae_std  rmse_mean  rmse_std  wape_percent_mean  wape_percent_std  mase_mean  mase_std
+y_quantity_sold            raw          all_test         lightgbm   37.8980   2.6529   159.1348   37.8355            80.6009           18.7555     0.8591    0.0960
+y_quantity_sold            raw          all_test    random_forest   40.0817   4.9839   159.9224   37.8034            85.0679           19.8625     0.9036    0.0681
+y_quantity_sold            raw          all_test          xgboost   37.9196   2.2255   158.9529   38.1657            80.8026           19.6369     0.8600    0.0957
+y_quantity_sold            raw common_lag12_lag1 last_value_naive   45.1954   0.1445   180.5495   24.6891            74.7635           13.6571     1.0987    0.0921
+y_quantity_sold            raw common_lag12_lag1         lightgbm   45.2772   1.9824   173.2162   20.1789            75.2258           17.2017     1.0987    0.0405
+y_quantity_sold            raw common_lag12_lag1    random_forest   46.0640   2.5991   175.5263   22.4715            76.6224           18.4640     1.1172    0.0271
+y_quantity_sold            raw common_lag12_lag1   seasonal_naive   57.9748   3.1947   226.9469    4.7214            95.4408           12.5391     1.4124    0.1913
+y_quantity_sold            raw common_lag12_lag1          xgboost   45.3870   2.0841   172.7170   19.7414            75.4231           17.4037     1.1012    0.0383
+
+PRICE (mean across folds)
+------------------------------------------------------------------------------
+          target target_version            subset               model  mae_mean  mae_std  rmse_mean  rmse_std  wape_percent_mean  wape_percent_std  mase_mean  mase_std
+y_avg_unit_price            raw   all_priced_test            lightgbm    0.8824   0.1380     3.9817    1.4081            26.9106            3.9118        NaN       NaN
+y_avg_unit_price            raw   all_priced_test       random_forest    0.8009   0.1268     3.7110    1.6009            24.4468            3.7705        NaN       NaN
+y_avg_unit_price            raw   all_priced_test             xgboost    0.8708   0.1261     4.0691    1.2066            26.5636            3.5690        NaN       NaN
+y_avg_unit_price            raw common_last_price last_observed_price    0.3674   0.0673     1.7994    0.5748            11.1582            1.7068        NaN       NaN
+y_avg_unit_price            raw common_last_price            lightgbm    0.5149   0.0952     3.2162    1.3532            15.6357            2.4544        NaN       NaN
+y_avg_unit_price            raw common_last_price       random_forest    0.4378   0.0744     2.8216    1.6379            13.3047            1.9418        NaN       NaN
+y_avg_unit_price            raw common_last_price             xgboost    0.5113   0.0895     3.3341    1.0869            15.5294            2.2722        NaN       NaN
+
+SELECTED MODELS
+------------------------------------------------------------------------------
+Quantity: lightgbm
+Price: random_forest
+
+SENSITIVITY: DELAYED MATCHES (LightGBM, fold 3)
+------------------------------------------------------------------------------
+                       definition   fold  n_rows     mae  wape_percent   mase
+demand (delayed matches excluded) fold_3   29691 43.8754       63.0623 1.1273
+ all sales (delayed matches kept) fold_3   29834 43.9837       62.9718 1.1074
+
+FINAL MODELS (trained on all complete months)
+------------------------------------------------------------------------------
+{
+  "quantity_cap_all_months": 812.0,
+  "cap_quantile": 0.99,
+  "feature_columns": [
+    "lag_qty_1",
+    "lag_qty_3",
+    "lag_qty_6",
+    "lag_qty_12",
+    "roll_mean_qty_3",
+    "roll_std_qty_3",
+    "roll_mean_qty_6",
+    "roll_std_qty_6",
+    "roll_mean_qty_12",
+    "roll_std_qty_12",
+    "sold_share_last_6",
+    "sold_share_last_12",
+    "months_since_first_sale",
+    "months_since_last_sale",
+    "cumulative_sold_months",
+    "lag_revenue_1",
+    "lag_price_1",
+    "last_observed_price",
+    "roll_mean_price_6",
+    "lag_return_units_1",
+    "roll_mean_return_units_3",
+    "product_qty_lag_1",
+    "product_qty_roll_mean_3",
+    "country_code",
+    "month_of_year",
+    "quarter",
+    "is_q4"
+  ],
+  "selected_quantity_model": "lightgbm",
+  "selected_price_model": "random_forest",
+  "folds": [
+    {
+      "name": "fold_1",
+      "train_end": "2010-05",
+      "test_start": "2010-06",
+      "test_end": "2010-11"
+    },
+    {
+      "name": "fold_2",
+      "train_end": "2010-11",
+      "test_start": "2010-12",
+      "test_end": "2011-05"
+    },
+    {
+      "name": "fold_3",
+      "train_end": "2011-05",
+      "test_start": "2011-06",
+      "test_end": "2011-11"
+    }
+  ],
+  "models_saved": [
+    "quantity_random_forest.joblib",
+    "quantity_xgboost.joblib",
+    "quantity_lightgbm.joblib",
+    "price_random_forest.joblib",
+    "price_xgboost.joblib",
+    "price_lightgbm.joblib"
+  ]
+}
